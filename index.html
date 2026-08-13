@@ -1,0 +1,1136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Surya Caterers and Decorators | Premium Catering in Guwahati</title>
+<meta name="description" content="Surya Caterers and Decorators — premium indoor & outdoor catering for weddings, corporate events, and celebrations in Guwahati, Assam.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,450;0,9..144,600;0,9..144,700;1,9..144,500&family=Work+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* ============ TOKENS ============ */
+:root{
+  --green-900:#0c3327;
+  --green-800:#12432f;
+  --green-700:#1a5540;
+  --gold-500:#c98a2b;
+  --gold-400:#dba54a;
+  --gold-300:#e8c079;
+  --maroon-700:#7a1f2b;
+  --maroon-600:#8f2a37;
+  --ivory-50:#faf6ec;
+  --ivory-100:#f3ecd9;
+  --ivory-200:#ece2c8;
+  --ink-900:#1c1a14;
+  --ink-700:#3a362c;
+  --white:#ffffff;
+  --shadow-soft: 0 10px 30px -12px rgba(12,51,39,0.25);
+  --shadow-card: 0 4px 18px -6px rgba(28,26,20,0.14);
+  --radius-lg: 22px;
+  --radius-md: 14px;
+  --radius-sm: 8px;
+  --font-display:'Fraunces', serif;
+  --font-body:'Work Sans', sans-serif;
+}
+
+*,*::before,*::after{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+@media (prefers-reduced-motion: reduce){
+  html{scroll-behavior:auto;}
+  *{animation-duration:0.01ms !important; animation-iteration-count:1 !important; transition-duration:0.01ms !important;}
+}
+body{
+  margin:0;
+  font-family:var(--font-body);
+  color:var(--ink-900);
+  background:var(--ivory-50);
+  -webkit-font-smoothing:antialiased;
+  overflow-x:hidden;
+}
+img{max-width:100%; display:block;}
+a{text-decoration:none; color:inherit;}
+ul{list-style:none; margin:0; padding:0;}
+button{font-family:inherit; cursor:pointer;}
+h1,h2,h3,h4{font-family:var(--font-display); margin:0; color:var(--green-900); line-height:1.1;}
+p{margin:0; line-height:1.65;}
+:focus-visible{outline:3px solid var(--gold-500); outline-offset:3px; border-radius:4px;}
+
+.wrap{max-width:1180px; margin:0 auto; padding:0 22px;}
+.eyebrow{
+  display:inline-flex; align-items:center; gap:8px;
+  font-size:.72rem; letter-spacing:.16em; text-transform:uppercase;
+  color:var(--gold-500); font-weight:600; margin-bottom:14px;
+}
+.eyebrow::before{content:""; width:22px; height:1px; background:var(--gold-500); display:inline-block;}
+.section{padding:74px 0;}
+.section-head{max-width:640px; margin:0 0 44px;}
+.section-head.center{margin-left:auto; margin-right:auto; text-align:center;}
+.section-title{font-size:clamp(1.9rem,4.5vw,2.7rem); font-weight:600;}
+.section-sub{margin-top:14px; color:var(--ink-700); font-size:1.02rem;}
+
+/* ============ SIGNATURE MOTIF: garland scallop divider ============ */
+.scallop{
+  display:block; width:100%; height:26px;
+  background-repeat:repeat-x; background-size:34px 26px;
+  background-image: radial-gradient(circle at 50% 0%, transparent 0 11px, var(--ivory-50) 11.5px);
+}
+.scallop.flip{transform:rotate(180deg);}
+.scallop.on-green{background-image: radial-gradient(circle at 50% 0%, transparent 0 11px, var(--green-900) 11.5px);}
+.ring-badge{
+  width:56px; height:56px; border-radius:50%;
+  border:1.5px solid var(--gold-500);
+  position:relative; flex-shrink:0;
+  display:flex; align-items:center; justify-content:center;
+}
+.ring-badge::before{
+  content:""; position:absolute; inset:-7px; border-radius:50%;
+  border:1px dashed var(--gold-300);
+}
+.ring-badge span{font-family:var(--font-display); font-weight:600; color:var(--gold-500); font-size:1.05rem;}
+
+/* reveal on scroll */
+.reveal{opacity:0; transform:translateY(24px); transition:opacity .7s ease, transform .7s ease;}
+.reveal.in{opacity:1; transform:translateY(0);}
+
+/* ============ BUTTONS ============ */
+.btn{
+  display:inline-flex; align-items:center; justify-content:center; gap:9px;
+  padding:14px 26px; border-radius:100px; font-weight:600; font-size:.95rem;
+  border:1.5px solid transparent; transition:transform .25s ease, box-shadow .25s ease, background .25s ease, color .25s ease;
+  white-space:nowrap;
+}
+.btn:active{transform:scale(.97);}
+.btn-primary{background:var(--maroon-700); color:var(--ivory-50); box-shadow:0 8px 22px -8px rgba(122,31,43,0.55);}
+.btn-primary:hover{background:var(--maroon-600); box-shadow:0 10px 26px -6px rgba(122,31,43,0.6); transform:translateY(-2px);}
+.btn-outline{border-color:rgba(250,246,236,0.55); color:var(--ivory-50);}
+.btn-outline:hover{background:rgba(250,246,236,0.12); transform:translateY(-2px);}
+.btn-gold{background:var(--gold-500); color:var(--green-900);}
+.btn-gold:hover{background:var(--gold-400); transform:translateY(-2px);}
+.btn-ghost{border-color:var(--green-900); color:var(--green-900);}
+.btn-ghost:hover{background:var(--green-900); color:var(--ivory-50);}
+.btn-sm{padding:10px 18px; font-size:.85rem;}
+.btn-block{width:100%;}
+
+/* ============ NAV ============ */
+.nav{
+  position:sticky; top:0; z-index:100;
+  background:rgba(250,246,236,0.9); backdrop-filter:blur(10px);
+  border-bottom:1px solid rgba(28,26,20,0.07);
+  transition:box-shadow .3s ease;
+}
+.nav.scrolled{box-shadow:0 6px 24px -12px rgba(12,51,39,0.25);}
+.nav-inner{display:flex; align-items:center; justify-content:space-between; padding:12px 22px; max-width:1180px; margin:0 auto;}
+.brand{display:flex; align-items:center; gap:12px;}
+.brand-mark{
+  width:42px; height:42px; border-radius:50%; background:var(--green-900);
+  display:flex; align-items:center; justify-content:center; position:relative; flex-shrink:0;
+}
+.brand-mark::before{content:""; position:absolute; inset:-5px; border-radius:50%; border:1px solid var(--gold-400);}
+.brand-mark span{font-family:var(--font-display); color:var(--gold-400); font-weight:600; font-size:1.05rem;}
+.brand-text{display:flex; flex-direction:column; line-height:1.15;}
+.brand-text .name{font-family:var(--font-display); font-weight:600; font-size:.98rem; color:var(--green-900); letter-spacing:.01em;}
+.brand-text .tag{font-size:.62rem; letter-spacing:.09em; text-transform:uppercase; color:var(--gold-500); font-weight:600;}
+.nav-links{display:none; align-items:center; gap:30px;}
+.nav-links a{font-size:.92rem; font-weight:500; color:var(--ink-700); position:relative; padding:4px 0;}
+.nav-links a::after{content:""; position:absolute; left:0; bottom:-2px; width:0; height:2px; background:var(--gold-500); transition:width .25s ease;}
+.nav-links a:hover{color:var(--green-900);}
+.nav-links a:hover::after{width:100%;}
+.nav-cta{display:none; align-items:center; gap:10px;}
+.hamburger{
+  display:flex; flex-direction:column; justify-content:center; gap:5px;
+  width:40px; height:40px; border:none; background:none; padding:0;
+}
+.hamburger span{display:block; width:24px; height:2px; background:var(--green-900); margin:0 auto; transition:transform .3s ease, opacity .3s ease;}
+.hamburger.open span:nth-child(1){transform:translateY(7px) rotate(45deg);}
+.hamburger.open span:nth-child(2){opacity:0;}
+.hamburger.open span:nth-child(3){transform:translateY(-7px) rotate(-45deg);}
+
+.mobile-menu{
+  position:fixed; inset:0 0 0 auto; width:82%; max-width:340px; height:100vh;
+  background:var(--green-900); z-index:200; transform:translateX(100%);
+  transition:transform .4s cubic-bezier(.77,0,.18,1); padding:26px 26px 40px;
+  overflow-y:auto; display:flex; flex-direction:column;
+}
+.mobile-menu.open{transform:translateX(0);}
+.mobile-overlay{position:fixed; inset:0; background:rgba(12,51,39,0.55); z-index:190; opacity:0; visibility:hidden; transition:opacity .35s ease;}
+.mobile-overlay.open{opacity:1; visibility:visible;}
+.mobile-menu-top{display:flex; justify-content:flex-end; margin-bottom:18px;}
+.mobile-menu-top button{background:none; border:1px solid rgba(250,246,236,0.3); border-radius:50%; width:38px; height:38px; color:var(--ivory-50); font-size:1.1rem;}
+.mobile-menu a.mlink{
+  display:block; color:var(--ivory-100); font-family:var(--font-display); font-size:1.3rem; font-weight:500;
+  padding:13px 0; border-bottom:1px solid rgba(250,246,236,0.12);
+}
+.mobile-menu-cta{margin-top:26px; display:flex; flex-direction:column; gap:12px;}
+.mobile-contact{margin-top:auto; padding-top:26px; color:var(--ivory-200); font-size:.85rem; display:flex; flex-direction:column; gap:8px;}
+.mobile-contact a{color:var(--gold-300);}
+
+@media(min-width:960px){
+  .nav-links{display:flex;}
+  .nav-cta{display:flex;}
+  .hamburger{display:none;}
+}
+
+/* ============ HERO ============ */
+.hero{
+  position:relative; min-height:92vh; display:flex; align-items:center;
+  background:
+    radial-gradient(1100px 640px at 82% -10%, rgba(201,138,43,0.28), transparent 60%),
+    radial-gradient(900px 600px at 8% 110%, rgba(122,31,43,0.35), transparent 60%),
+    linear-gradient(160deg, var(--green-900) 0%, #0a2a20 62%, #081f18 100%);
+  overflow:hidden; padding:150px 0 90px;
+}
+.hero::before{
+  content:""; position:absolute; inset:0; opacity:.15; pointer-events:none;
+  background-image: radial-gradient(circle, var(--gold-300) 1.2px, transparent 1.2px);
+  background-size:26px 26px;
+}
+.hero-ring{
+  position:absolute; width:520px; height:520px; border-radius:50%;
+  border:1px dashed rgba(219,165,74,0.35); top:-140px; right:-160px; pointer-events:none;
+}
+.hero-ring::before{content:""; position:absolute; inset:38px; border-radius:50%; border:1px solid rgba(219,165,74,0.22);}
+.hero-inner{position:relative; z-index:2; display:grid; gap:44px;}
+.hero-copy{max-width:640px;}
+.hero-eyebrow{
+  display:inline-flex; align-items:center; gap:10px; padding:8px 16px 8px 8px;
+  border:1px solid rgba(232,192,121,0.4); border-radius:100px; margin-bottom:24px;
+}
+.hero-eyebrow .dot{width:26px; height:26px; border-radius:50%; background:var(--gold-500); display:flex; align-items:center; justify-content:center; font-size:.75rem;}
+.hero-eyebrow span.txt{color:var(--gold-300); font-size:.78rem; letter-spacing:.05em; font-weight:600;}
+.hero h1{
+  color:var(--ivory-50); font-size:clamp(2.4rem,6.4vw,4.1rem); font-weight:600; letter-spacing:-.01em;
+}
+.hero h1 em{color:var(--gold-400); font-style:italic; font-weight:500;}
+.hero-headline{
+  color:var(--ivory-100); font-size:clamp(1.15rem,2.6vw,1.4rem); margin-top:20px; font-weight:400;
+  max-width:520px;
+}
+.hero-desc{color:rgba(243,236,217,0.72); margin-top:16px; font-size:1rem; max-width:520px;}
+.hero-cta-row{display:flex; flex-wrap:wrap; gap:14px; margin-top:34px;}
+.hero-meta{display:flex; flex-wrap:wrap; gap:22px; margin-top:42px; padding-top:26px; border-top:1px solid rgba(250,246,236,0.15);}
+.hero-meta-item{display:flex; align-items:center; gap:10px; color:var(--ivory-100); font-size:.87rem;}
+.hero-meta-item .ic{color:var(--gold-400); flex-shrink:0;}
+.hero-visual{position:relative; display:none;}
+.hero-plate{
+  position:relative; border-radius:32px; overflow:hidden; aspect-ratio:4/5;
+  background:
+    radial-gradient(circle at 30% 20%, rgba(219,165,74,0.5), transparent 55%),
+    radial-gradient(circle at 75% 75%, rgba(122,31,43,0.55), transparent 55%),
+    linear-gradient(150deg,#173d2c,#0c261c);
+  box-shadow:var(--shadow-soft); border:1px solid rgba(232,192,121,0.25);
+  display:flex; align-items:center; justify-content:center;
+}
+.hero-plate-ring{
+  width:70%; aspect-ratio:1; border-radius:50%; border:1.5px dashed rgba(232,192,121,0.55);
+  display:flex; align-items:center; justify-content:center; position:relative;
+}
+.hero-plate-ring::before{content:""; position:absolute; inset:16%; border-radius:50%; border:1px solid rgba(232,192,121,0.3);}
+.hero-plate-ring .center-ic{color:var(--gold-300); opacity:.9;}
+.hero-float-card{
+  position:absolute; bottom:-22px; left:-22px; background:var(--white); border-radius:var(--radius-md);
+  box-shadow:var(--shadow-card); padding:16px 20px; display:flex; align-items:center; gap:12px; max-width:230px;
+}
+.hero-float-card .num{font-family:var(--font-display); font-size:1.5rem; color:var(--maroon-700); font-weight:600;}
+.hero-float-card .lbl{font-size:.74rem; color:var(--ink-700); line-height:1.3;}
+
+@media(min-width:860px){
+  .hero-inner{grid-template-columns:1.15fr 0.85fr; align-items:center;}
+  .hero-visual{display:block;}
+}
+
+/* ============ TRUST STRIP ============ */
+.trust{background:var(--ivory-100); padding:52px 0;}
+.trust-grid{display:grid; grid-template-columns:repeat(2,1fr); gap:22px;}
+.trust-item{display:flex; flex-direction:column; align-items:flex-start; gap:12px; text-align:left;}
+.trust-ic{
+  width:52px; height:52px; border-radius:50%; background:var(--white); display:flex; align-items:center; justify-content:center;
+  color:var(--maroon-700); box-shadow:var(--shadow-card); flex-shrink:0;
+}
+.trust-item h4{font-size:1rem; color:var(--green-900);}
+.trust-item p{font-size:.85rem; color:var(--ink-700);}
+@media(min-width:700px){.trust-grid{grid-template-columns:repeat(3,1fr);}}
+@media(min-width:1000px){.trust-grid{grid-template-columns:repeat(5,1fr);}}
+
+/* ============ ABOUT ============ */
+.about-grid{display:grid; gap:40px; align-items:center;}
+.about-img{
+  position:relative; border-radius:var(--radius-lg); overflow:hidden; aspect-ratio:1/1;
+  background:
+    radial-gradient(circle at 25% 25%, rgba(201,138,43,0.5), transparent 55%),
+    radial-gradient(circle at 80% 80%, rgba(15,61,46,0.75), transparent 60%),
+    linear-gradient(140deg,#e9dfc4,#cdbf95);
+  display:flex; align-items:center; justify-content:center; box-shadow:var(--shadow-soft);
+}
+.about-img .frame-ring{width:60%; aspect-ratio:1; border-radius:50%; border:1.5px dashed rgba(250,246,236,0.6); display:flex; align-items:center; justify-content:center;}
+.about-stats{display:flex; gap:14px; margin-top:20px; flex-wrap:wrap;}
+.stat-pill{background:var(--white); border-radius:var(--radius-md); padding:16px 20px; box-shadow:var(--shadow-card); flex:1; min-width:130px;}
+.stat-pill .n{font-family:var(--font-display); font-size:1.5rem; color:var(--maroon-700); font-weight:600;}
+.stat-pill .l{font-size:.76rem; color:var(--ink-700); margin-top:2px;}
+.about-body p + p{margin-top:14px;}
+.about-body{color:var(--ink-700);}
+.about-list{margin-top:20px; display:flex; flex-direction:column; gap:10px;}
+.about-list li{display:flex; gap:10px; align-items:flex-start; font-size:.92rem; color:var(--ink-900);}
+.about-list .chk{color:var(--gold-500); flex-shrink:0; margin-top:2px;}
+@media(min-width:900px){.about-grid{grid-template-columns:0.9fr 1.1fr;}}
+
+/* ============ SERVICE / MENU / WHY CARDS ============ */
+.card-grid{display:grid; gap:22px; grid-template-columns:1fr;}
+@media(min-width:640px){.card-grid{grid-template-columns:repeat(2,1fr);}}
+@media(min-width:1000px){.card-grid.cols-4{grid-template-columns:repeat(4,1fr);}}
+@media(min-width:900px){.card-grid.cols-3{grid-template-columns:repeat(3,1fr);}}
+
+.service-card{
+  background:var(--white); border-radius:var(--radius-lg); overflow:hidden; box-shadow:var(--shadow-card);
+  transition:transform .35s ease, box-shadow .35s ease; display:flex; flex-direction:column;
+}
+.service-card:hover{transform:translateY(-8px); box-shadow:0 20px 40px -14px rgba(12,51,39,0.28);}
+.service-thumb{
+  aspect-ratio:16/10; position:relative; display:flex; align-items:center; justify-content:center;
+  color:var(--ivory-50);
+}
+.service-thumb .sic{opacity:.95;}
+.service-thumb::after{content:""; position:absolute; inset:0; background:linear-gradient(0deg, rgba(12,51,39,0.35), transparent 55%);}
+.t1{background:linear-gradient(135deg,#173d2c,#0c261c);}
+.t2{background:linear-gradient(135deg,#7a1f2b,#4c1119);}
+.t3{background:linear-gradient(135deg,#b47a25,#7d5416);}
+.t4{background:linear-gradient(135deg,#1a5540,#0c3327);}
+.t5{background:linear-gradient(135deg,#8f2a37,#5c1a22);}
+.t6{background:linear-gradient(135deg,#c98a2b,#8a5c17);}
+.t7{background:linear-gradient(135deg,#12432f,#081f18);}
+.t8{background:linear-gradient(135deg,#5c1a22,#2f0d12);}
+.service-body{padding:22px 22px 24px; display:flex; flex-direction:column; gap:10px; flex:1;}
+.service-body h4{font-size:1.08rem; color:var(--green-900);}
+.service-body p{font-size:.87rem; color:var(--ink-700); flex:1;}
+.service-link{display:inline-flex; align-items:center; gap:6px; font-size:.83rem; font-weight:600; color:var(--maroon-700); margin-top:4px;}
+.service-link svg{transition:transform .25s ease;}
+.service-card:hover .service-link svg{transform:translateX(4px);}
+
+/* menu cards */
+.menu-card{
+  background:var(--white); border-radius:var(--radius-lg); padding:26px 22px; box-shadow:var(--shadow-card);
+  transition:transform .3s ease, box-shadow .3s ease; border-top:3px solid var(--gold-500);
+}
+.menu-card:hover{transform:translateY(-6px); box-shadow:0 18px 36px -14px rgba(12,51,39,0.25);}
+.menu-card .mic{
+  width:54px; height:54px; border-radius:50%; background:var(--ivory-100); display:flex; align-items:center; justify-content:center;
+  color:var(--maroon-700); margin-bottom:16px;
+}
+.menu-card h4{font-size:1.05rem; margin-bottom:8px;}
+.menu-card ul{display:flex; flex-direction:column; gap:6px;}
+.menu-card ul li{font-size:.85rem; color:var(--ink-700); position:relative; padding-left:14px;}
+.menu-card ul li::before{content:""; position:absolute; left:0; top:9px; width:5px; height:5px; border-radius:50%; background:var(--gold-500);}
+
+/* why choose us */
+.why-card{display:flex; gap:16px; padding:22px; background:var(--white); border-radius:var(--radius-md); box-shadow:var(--shadow-card); transition:transform .3s ease;}
+.why-card:hover{transform:translateY(-5px);}
+.why-ic{width:46px; height:46px; border-radius:12px; background:var(--green-900); color:var(--gold-400); display:flex; align-items:center; justify-content:center; flex-shrink:0;}
+.why-card h4{font-size:.98rem; margin-bottom:5px; color:var(--green-900);}
+.why-card p{font-size:.83rem; color:var(--ink-700);}
+
+.section-dark{background:var(--green-900); color:var(--ivory-100);}
+.section-dark .section-title{color:var(--ivory-50);}
+.section-dark .section-sub{color:rgba(243,236,217,0.72);}
+.section-dark .eyebrow{color:var(--gold-400);}
+.section-dark .eyebrow::before{background:var(--gold-400);}
+
+/* testimonials */
+.testi-track{display:grid; gap:22px; grid-template-columns:1fr;}
+@media(min-width:800px){.testi-track{grid-template-columns:repeat(3,1fr);}}
+.testi-card{background:rgba(250,246,236,0.06); border:1px solid rgba(250,246,236,0.14); border-radius:var(--radius-lg); padding:26px; display:flex; flex-direction:column; gap:16px;}
+.testi-stars{color:var(--gold-400); letter-spacing:2px; font-size:.9rem;}
+.testi-card p.quote{font-size:.95rem; color:var(--ivory-100); line-height:1.7;}
+.testi-who{display:flex; align-items:center; gap:12px; margin-top:auto;}
+.testi-avatar{width:42px; height:42px; border-radius:50%; background:var(--gold-500); color:var(--green-900); display:flex; align-items:center; justify-content:center; font-family:var(--font-display); font-weight:600;}
+.testi-who .n{font-size:.88rem; font-weight:600; color:var(--ivory-50);}
+.testi-who .r{font-size:.74rem; color:rgba(243,236,217,0.6);}
+
+/* gallery */
+.gallery-grid{display:grid; grid-template-columns:repeat(2,1fr); gap:14px;}
+@media(min-width:700px){.gallery-grid{grid-template-columns:repeat(4,1fr);}}
+.gallery-item{
+  border-radius:var(--radius-md); aspect-ratio:1/1; overflow:hidden; position:relative;
+  display:flex; align-items:center; justify-content:center; color:rgba(250,246,236,0.85);
+  transition:transform .4s ease;
+}
+.gallery-item:hover{transform:scale(1.04);}
+.gallery-item:nth-child(1){grid-row:span 2; aspect-ratio:1/2.15; background:linear-gradient(150deg,#173d2c,#0c261c);}
+.gallery-item:nth-child(2){background:linear-gradient(150deg,#b47a25,#7d5416);}
+.gallery-item:nth-child(3){background:linear-gradient(150deg,#7a1f2b,#4c1119);}
+.gallery-item:nth-child(4){background:linear-gradient(150deg,#1a5540,#0c3327);}
+.gallery-item:nth-child(5){background:linear-gradient(150deg,#8f2a37,#5c1a22);}
+.gallery-item:nth-child(6){background:linear-gradient(150deg,#c98a2b,#8a5c17);}
+.gallery-item:nth-child(7){grid-column:span 2; background:linear-gradient(150deg,#12432f,#081f18);}
+
+/* CTA band */
+.cta-band{
+  background:
+    radial-gradient(700px 340px at 15% 20%, rgba(201,138,43,0.35), transparent 60%),
+    linear-gradient(140deg, var(--maroon-700), #4c1119);
+  border-radius:var(--radius-lg); padding:48px 30px; text-align:center; position:relative; overflow:hidden;
+}
+.cta-band h3{color:var(--ivory-50); font-size:clamp(1.5rem,4vw,2.2rem); font-weight:600;}
+.cta-band p{color:rgba(250,246,236,0.82); margin-top:12px; max-width:480px; margin-left:auto; margin-right:auto;}
+.cta-band .hero-cta-row{justify-content:center; margin-top:26px;}
+
+/* ============ CONTACT ============ */
+.contact-grid{display:grid; gap:34px;}
+@media(min-width:940px){.contact-grid{grid-template-columns:1fr 1.15fr;}}
+.contact-info-card{background:var(--green-900); color:var(--ivory-100); border-radius:var(--radius-lg); padding:34px 28px; position:relative; overflow:hidden;}
+.contact-info-card::before{content:""; position:absolute; width:280px; height:280px; border-radius:50%; border:1px dashed rgba(232,192,121,0.25); top:-90px; right:-90px;}
+.contact-item{display:flex; gap:14px; align-items:flex-start; padding:16px 0; border-bottom:1px solid rgba(250,246,236,0.12);}
+.contact-item:last-of-type{border-bottom:none;}
+.contact-item .ic{width:40px; height:40px; border-radius:10px; background:rgba(232,192,121,0.15); color:var(--gold-400); display:flex; align-items:center; justify-content:center; flex-shrink:0;}
+.contact-item .lbl{font-size:.7rem; text-transform:uppercase; letter-spacing:.08em; color:var(--gold-300); margin-bottom:3px;}
+.contact-item .val{font-size:.93rem; color:var(--ivory-50); line-height:1.5;}
+.contact-item a.val:hover{color:var(--gold-300);}
+.social-row{display:flex; gap:12px; margin-top:24px;}
+.social-btn{width:42px; height:42px; border-radius:50%; border:1px solid rgba(250,246,236,0.3); display:flex; align-items:center; justify-content:center; color:var(--ivory-100); transition:background .25s ease, transform .25s ease;}
+.social-btn:hover{background:var(--gold-500); color:var(--green-900); transform:translateY(-3px);}
+
+.form-card{background:var(--white); border-radius:var(--radius-lg); box-shadow:var(--shadow-card); padding:34px 28px;}
+.form-row{display:grid; gap:16px; grid-template-columns:1fr;}
+@media(min-width:560px){.form-row.two{grid-template-columns:1fr 1fr;}}
+.field{display:flex; flex-direction:column; gap:7px; margin-bottom:16px;}
+.field label{font-size:.8rem; font-weight:600; color:var(--green-900);}
+.field input, .field select, .field textarea{
+  border:1.5px solid var(--ivory-200); background:var(--ivory-50); border-radius:var(--radius-sm);
+  padding:12px 14px; font-family:inherit; font-size:.92rem; color:var(--ink-900); transition:border-color .2s ease, background .2s ease;
+}
+.field input:focus, .field select:focus, .field textarea:focus{border-color:var(--gold-500); background:var(--white); outline:none;}
+.field textarea{resize:vertical; min-height:96px;}
+.form-note{font-size:.78rem; color:var(--ink-700); margin-top:14px; text-align:center;}
+
+/* map placeholder */
+.map-block{margin-top:22px; border-radius:var(--radius-md); overflow:hidden; aspect-ratio:16/7; background:linear-gradient(135deg,#e9dfc4,#cdbf95); display:flex; align-items:center; justify-content:center; box-shadow:var(--shadow-card); position:relative;}
+.map-block .pin{display:flex; flex-direction:column; align-items:center; gap:8px; color:var(--maroon-700);}
+.map-block .pin span{font-size:.78rem; font-weight:600; color:var(--ink-700); background:rgba(255,255,255,0.85); padding:4px 12px; border-radius:100px;}
+
+/* ============ FOOTER ============ */
+footer{background:#081f18; color:rgba(243,236,217,0.75); padding:56px 0 24px;}
+.footer-grid{display:grid; gap:36px; grid-template-columns:1fr;}
+@media(min-width:800px){.footer-grid{grid-template-columns:1.3fr 1fr 1fr 1.1fr;}}
+.footer-brand p{font-size:.85rem; margin-top:14px; max-width:280px; color:rgba(243,236,217,0.6);}
+.footer-col h5{color:var(--gold-400); font-size:.82rem; letter-spacing:.06em; text-transform:uppercase; margin-bottom:16px;}
+.footer-col ul{display:flex; flex-direction:column; gap:10px;}
+.footer-col a{font-size:.86rem; color:rgba(243,236,217,0.75); transition:color .2s ease;}
+.footer-col a:hover{color:var(--gold-400);}
+.footer-bottom{margin-top:44px; padding-top:22px; border-top:1px solid rgba(250,246,236,0.1); display:flex; flex-direction:column; gap:10px; align-items:center; text-align:center; font-size:.78rem; color:rgba(243,236,217,0.5);}
+@media(min-width:700px){.footer-bottom{flex-direction:row; justify-content:space-between; text-align:left;}}
+
+/* ============ FLOATING WHATSAPP ============ */
+.whatsapp-float{
+  position:fixed; bottom:22px; right:22px; z-index:150;
+  width:58px; height:58px; border-radius:50%; background:#25D366; color:#fff;
+  display:flex; align-items:center; justify-content:center; box-shadow:0 10px 26px -6px rgba(37,211,102,0.55);
+  transition:transform .25s ease;
+}
+.whatsapp-float:hover{transform:scale(1.08);}
+.whatsapp-float::before{
+  content:""; position:absolute; inset:0; border-radius:50%; background:#25D366; opacity:.5;
+  animation:pulse 2.2s infinite;
+}
+@keyframes pulse{
+  0%{transform:scale(1); opacity:.5;}
+  70%{transform:scale(1.6); opacity:0;}
+  100%{transform:scale(1.6); opacity:0;}
+}
+
+/* utility */
+.hide-mobile{display:none;}
+@media(min-width:900px){.hide-mobile{display:inline-flex;}}
+</style>
+</head>
+<body>
+
+<!-- ============ NAV ============ -->
+<header class="nav" id="siteNav">
+  <div class="nav-inner">
+    <a href="#home" class="brand">
+      <div class="brand-mark"><span>SC</span></div>
+      <div class="brand-text">
+        <span class="name">Surya Caterers</span>
+        <span class="tag">&amp; Decorators</span>
+      </div>
+    </a>
+    <nav class="nav-links">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#menu">Menu</a>
+      <a href="#why-us">Why Us</a>
+      <a href="#testimonials">Testimonials</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="nav-cta">
+      <a href="tel:+919864065485" class="btn btn-ghost btn-sm hide-mobile">Call Now</a>
+      <a href="#contact" class="btn btn-primary btn-sm">Get a Quote</a>
+    </div>
+    <button class="hamburger" id="hamburgerBtn" aria-label="Open menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<div class="mobile-overlay" id="mobileOverlay"></div>
+<aside class="mobile-menu" id="mobileMenu">
+  <div class="mobile-menu-top">
+    <button id="closeMenuBtn" aria-label="Close menu">✕</button>
+  </div>
+  <a href="#home" class="mlink">Home</a>
+  <a href="#about" class="mlink">About</a>
+  <a href="#services" class="mlink">Services</a>
+  <a href="#menu" class="mlink">Menu</a>
+  <a href="#why-us" class="mlink">Why Us</a>
+  <a href="#testimonials" class="mlink">Testimonials</a>
+  <a href="#contact" class="mlink">Contact</a>
+  <div class="mobile-menu-cta">
+    <a href="#contact" class="btn btn-gold btn-block">Get a Catering Quote</a>
+    <a href="https://wa.me/919864065485" target="_blank" rel="noopener" class="btn btn-outline btn-block">Chat on WhatsApp</a>
+  </div>
+  <div class="mobile-contact">
+    <span>Call us</span>
+    <a href="tel:+919864065485">+91 98640 65485</a>
+    <a href="tel:+918638442005">+91 86384 42005</a>
+    <a href="mailto:suryacaterer@yahoo.in">suryacaterer@yahoo.in</a>
+  </div>
+</aside>
+
+<!-- ============ HERO ============ -->
+<section class="hero" id="home">
+  <div class="hero-ring" aria-hidden="true"></div>
+  <div class="wrap hero-inner">
+    <div class="hero-copy">
+      <div class="hero-eyebrow">
+        <span class="dot">✦</span>
+        <span class="txt">GUWAHATI · INDOOR &amp; OUTDOOR CATERING</span>
+      </div>
+      <h1>Delicious Catering for <em>Every</em> Occasion</h1>
+      <p class="hero-headline">Surya Caterers and Decorators — Redefining Celebration.</p>
+      <p class="hero-desc">From intimate family gatherings to grand weddings, we bring fresh, flavourful food and warm, professional service to every event across Guwahati and beyond. One call plans your entire menu.</p>
+      <div class="hero-cta-row">
+        <a href="#contact" class="btn btn-primary">Get a Catering Quote</a>
+        <a href="#menu" class="btn btn-outline">View Our Menu</a>
+      </div>
+      <div class="hero-meta">
+        <div class="hero-meta-item">
+          <svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 1 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+          Freshly prepared, every time
+        </div>
+        <div class="hero-meta-item">
+          <svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 21s-8-4.5-8-11a8 8 0 0 1 16 0c0 6.5-8 11-8 11z"/><circle cx="12" cy="10" r="2.5"/></svg>
+          Serving Guwahati &amp; nearby areas
+        </div>
+        <div class="hero-meta-item">
+          <svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 6v6l4 2"/><circle cx="12" cy="12" r="9"/></svg>
+          Reliable &amp; on-time service
+        </div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="hero-plate">
+        <div class="hero-plate-ring">
+          <svg class="center-ic" width="72" height="72" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3">
+            <path d="M12 2c-1 3-3 4-3 7a3 3 0 0 0 6 0c0-3-2-4-3-7z"/>
+            <path d="M12 12v9"/><path d="M8 21h8"/>
+          </svg>
+        </div>
+        <div class="hero-float-card">
+          <span class="num">100%</span>
+          <span class="lbl">Custom menus tailored to your event &amp; guest count</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<div class="scallop on-green" aria-hidden="true"></div>
+
+<!-- ============ TRUST STRIP ============ -->
+<section class="trust">
+  <div class="wrap">
+    <div class="trust-grid">
+      <div class="trust-item reveal">
+        <div class="trust-ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 1 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg></div>
+        <h4>Freshly Prepared</h4>
+        <p>Every dish cooked fresh, close to your event time.</p>
+      </div>
+      <div class="trust-item reveal">
+        <div class="trust-ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 19.5V6a2 2 0 0 1 2-2h13"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></div>
+        <h4>Custom Menus</h4>
+        <p>Menus tailored to your taste, guests and budget.</p>
+      </div>
+      <div class="trust-item reveal">
+        <div class="trust-ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><rect x="8" y="2" width="8" height="4" rx="1"/></svg></div>
+        <h4>Professional Service</h4>
+        <p>Trained staff who handle every detail with care.</p>
+      </div>
+      <div class="trust-item reveal">
+        <div class="trust-ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 22v-7l8-4 8 4v7"/><path d="M12 2 4 6v4l8 4 8-4V6z"/></svg></div>
+        <h4>Catering for All Occasions</h4>
+        <p>Weddings to corporate events, big or small.</p>
+      </div>
+      <div class="trust-item reveal">
+        <div class="trust-ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 6v6l4 2"/><circle cx="12" cy="12" r="9"/></svg></div>
+        <h4>Reliable &amp; On-Time</h4>
+        <p>Punctual set-up so your event runs smoothly.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ABOUT ============ -->
+<section class="section" id="about">
+  <div class="wrap">
+    <div class="about-grid">
+      <div class="reveal">
+        <div class="about-img">
+          <div class="frame-ring"></div>
+        </div>
+        <div class="about-stats">
+          <div class="stat-pill"><div class="n">[X]+</div><div class="l">Years of Experience</div></div>
+          <div class="stat-pill"><div class="n">[X]+</div><div class="l">Events Catered</div></div>
+          <div class="stat-pill"><div class="n">[X]+</div><div class="l">Happy Families</div></div>
+        </div>
+      </div>
+      <div class="reveal">
+        <div class="eyebrow">Our Story</div>
+        <h2 class="section-title">A Family Tradition of Feeding Celebrations</h2>
+        <div class="about-body" style="margin-top:18px;">
+          <p>Surya Caterers and Decorators began with a simple belief — every celebration deserves food that is fresh, flavourful, and served with genuine care. Over the years, we've grown into a trusted name for indoor and outdoor catering across Guwahati, known for consistency, warmth, and attention to detail.</p>
+          <p>Our food philosophy is simple: use quality ingredients, respect traditional flavours, and present every dish beautifully — whether it's an intimate family lunch or a grand wedding feast for hundreds of guests.</p>
+        </div>
+        <ul class="about-list">
+          <li><span class="chk">✓</span> Experienced team handling events of every scale</li>
+          <li><span class="chk">✓</span> Complete indoor &amp; outdoor catering and décor solutions</li>
+          <li><span class="chk">✓</span> Personalised menu planning for every occasion</li>
+        </ul>
+        <a href="#contact" class="btn btn-ghost" style="margin-top:26px;">Learn More About Us</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="scallop" aria-hidden="true"></div>
+
+<!-- ============ SERVICES ============ -->
+<section class="section" id="services" style="background:var(--ivory-100);">
+  <div class="wrap">
+    <div class="section-head center reveal">
+      <div class="eyebrow" style="justify-content:center;">What We Offer</div>
+      <h2 class="section-title">Catering Services for Every Celebration</h2>
+      <p class="section-sub">Whatever the occasion, we design a menu and service plan to match — indoors or outdoors, intimate or grand.</p>
+    </div>
+    <div class="card-grid cols-4">
+
+      <div class="service-card reveal">
+        <div class="service-thumb t1"><svg class="sic" width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20 12H4a8 8 0 0 0 16 0z"/><path d="M12 2v6M8 4l1 4M16 4l-1 4"/></svg></div>
+        <div class="service-body">
+          <h4>Wedding Catering</h4>
+          <p>Elegant multi-course menus and seamless service for your big day, from the sangeet to the reception.</p>
+          <a href="#contact" class="service-link">Enquire now <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        </div>
+      </div>
+
+      <div class="service-card reveal">
+        <div class="service-thumb t2"><svg class="sic" width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2v4M8 6h8l2 4H6l2-4z"/><path d="M4 22h16M6 10l1 12M18 10l-1 12"/></svg></div>
+        <div class="service-body">
+          <h4>Birthday Parties</h4>
+          <p>Fun, delicious spreads for birthdays of every age — from kids' favourites to elegant adult menus.</p>
+          <a href="#contact" class="service-link">Enquire now <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        </div>
+      </div>
+
+      <div class="service-card reveal">
+        <div class="service-thumb t3"><svg class="sic" width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="7" width="18" height="13" rx="1"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/></svg></div>
+        <div class="service-body">
+          <h4>Corporate Catering</h4>
+          <p>Professional, timely catering for meetings, conferences, and office celebrations.</p>
+          <a href="#contact" class="service-link">Enquire now <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        </div>
+      </div>
+
+      <div class="service-card reveal">
+        <div class="service-thumb t4"><svg class="sic" width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 21s-8-4.5-8-11a8 8 0 0 1 16 0c0 6.5-8 11-8 11z"/><circle cx="12" cy="10" r="2.5"/></svg></div>
+        <div class="service-body">
+          <h4>Private Events</h4>
+          <p>Personalised catering for house parties, get-togethers, and private celebrations.</p>
+          <a href="#contact" class="service-link">Enquire now <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        </div>
+      </div>
+
+      <div class="service-card reveal">
+        <div class="service-thumb t5"><svg class="sic" width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 21c4-3 7-6.5 7-10.5A7 7 0 0 0 5 10.5C5 14.5 8 18 12 21z"/></svg></div>
+        <div class="service-body">
+          <h4>Anniversary Celebrations</h4>
+          <p>Thoughtfully curated menus to mark your special milestones in style.</p>
+          <a href="#contact" class="service-link">Enquire now <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        </div>
+      </div>
+
+      <div class="service-card reveal">
+        <div class="service-thumb t6"><svg class="sic" width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2c-1 3-3 4-3 7a3 3 0 0 0 6 0c0-3-2-4-3-7z"/><path d="M12 12v9M8 21h8"/></svg></div>
+        <div class="service-body">
+          <h4>Festival &amp; Holiday Catering</h4>
+          <p>Traditional festive menus prepared with authentic flavours for every celebration.</p>
+          <a href="#contact" class="service-link">Enquire now <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        </div>
+      </div>
+
+      <div class="service-card reveal">
+        <div class="service-thumb t7"><svg class="sic" width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></div>
+        <div class="service-body">
+          <h4>School &amp; College Events</h4>
+          <p>Safe, hygienic, budget-friendly catering for annual days, fests, and functions.</p>
+          <a href="#contact" class="service-link">Enquire now <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        </div>
+      </div>
+
+      <div class="service-card reveal">
+        <div class="service-thumb t8"><svg class="sic" width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg></div>
+        <div class="service-body">
+          <h4>Custom Catering</h4>
+          <p>Have something unique in mind? We design a bespoke menu for any occasion.</p>
+          <a href="#contact" class="service-link">Enquire now <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============ FEATURED MENU ============ -->
+<section class="section" id="menu">
+  <div class="wrap">
+    <div class="section-head center reveal">
+      <div class="eyebrow" style="justify-content:center;">Taste the Difference</div>
+      <h2 class="section-title">From Our Kitchen to Your Celebration</h2>
+      <p class="section-sub">A glimpse of the flavours we're known for. Every menu is fully customisable to your event and preferences.</p>
+    </div>
+    <div class="card-grid cols-3">
+
+      <div class="menu-card reveal">
+        <div class="mic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M9 9h.01M15 9h.01M8 14c1.5 2 6.5 2 8 0"/></svg></div>
+        <h4>Starters</h4>
+        <ul>
+          <li>Assamese-style fritters</li>
+          <li>Paneer &amp; vegetable tikka</li>
+          <li>Chicken/fish starters</li>
+        </ul>
+      </div>
+
+      <div class="menu-card reveal">
+        <div class="mic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 19.5V6a2 2 0 0 1 2-2h13"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></div>
+        <h4>Main Course</h4>
+        <ul>
+          <li>Traditional curries</li>
+          <li>Seasonal vegetable dishes</li>
+          <li>Regional Assamese specialities</li>
+        </ul>
+      </div>
+
+      <div class="menu-card reveal">
+        <div class="mic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><ellipse cx="12" cy="12" rx="9" ry="5"/><path d="M3 12v3c0 2.8 4 5 9 5s9-2.2 9-5v-3"/></svg></div>
+        <h4>Rice &amp; Biryani</h4>
+        <ul>
+          <li>Fragrant vegetable biryani</li>
+          <li>Chicken/mutton biryani</li>
+          <li>Steamed &amp; pulao varieties</li>
+        </ul>
+      </div>
+
+      <div class="menu-card reveal">
+        <div class="mic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="8"/></svg></div>
+        <h4>Breads</h4>
+        <ul>
+          <li>Tandoori roti &amp; naan</li>
+          <li>Luchi / puri</li>
+          <li>Stuffed parathas</li>
+        </ul>
+      </div>
+
+      <div class="menu-card reveal">
+        <div class="mic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 2c-1 3-3 4-3 7a3 3 0 0 0 6 0c0-3-2-4-3-7z"/><path d="M12 12v9M8 21h8"/></svg></div>
+        <h4>Desserts</h4>
+        <ul>
+          <li>Traditional Assamese sweets</li>
+          <li>Payesh &amp; kheer</li>
+          <li>Festive dessert platters</li>
+        </ul>
+      </div>
+
+      <div class="menu-card reveal">
+        <div class="mic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M8 2h8l-1 6H9L8 2z"/><path d="M9 8h6l1 13a1 1 0 0 1-1 1H9a1 1 0 0 1-1-1L9 8z"/></svg></div>
+        <h4>Beverages</h4>
+        <ul>
+          <li>Fresh juices &amp; mocktails</li>
+          <li>Traditional tea &amp; coffee</li>
+          <li>Welcome drinks for guests</li>
+        </ul>
+      </div>
+
+    </div>
+    <div style="text-align:center; margin-top:38px;" class="reveal">
+      <a href="#contact" class="btn btn-primary">View Full Menu</a>
+    </div>
+  </div>
+</section>
+
+<div class="scallop on-green" aria-hidden="true"></div>
+
+<!-- ============ WHY CHOOSE US ============ -->
+<section class="section section-dark" id="why-us">
+  <div class="wrap">
+    <div class="section-head center reveal">
+      <div class="eyebrow" style="justify-content:center;">Our Promise</div>
+      <h2 class="section-title">Why Families Choose Surya Caterers</h2>
+      <p class="section-sub">Trust, taste, and dependable service — the reasons hosts across Guwahati come back to us for every celebration.</p>
+    </div>
+    <div class="card-grid cols-4">
+      <div class="why-card reveal">
+        <div class="why-ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 1 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg></div>
+        <div><h4>Fresh Ingredients</h4><p>Sourced and prepared close to serving time.</p></div>
+      </div>
+      <div class="why-card reveal">
+        <div class="why-ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M8 14c1.5 2 6.5 2 8 0M9 9h.01M15 9h.01"/><circle cx="12" cy="12" r="9"/></svg></div>
+        <div><h4>Delicious &amp; Consistent</h4><p>The same great taste, every single event.</p></div>
+      </div>
+      <div class="why-card reveal">
+        <div class="why-ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 19.5V6a2 2 0 0 1 2-2h13"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></div>
+        <div><h4>Customisable Menus</h4><p>Built around your taste, guests and budget.</p></div>
+      </div>
+      <div class="why-card reveal">
+        <div class="why-ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg></div>
+        <div><h4>Experienced Team</h4><p>Skilled cooks and service staff you can trust.</p></div>
+      </div>
+      <div class="why-card reveal">
+        <div class="why-ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></svg></div>
+        <div><h4>Professional Presentation</h4><p>Beautifully styled food and table displays.</p></div>
+      </div>
+      <div class="why-card reveal">
+        <div class="why-ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20 12H4a8 8 0 0 0 16 0z"/><path d="M12 2v6M8 4l1 4M16 4l-1 4"/></svg></div>
+        <div><h4>Flexible Packages</h4><p>Options to suit every guest count and budget.</p></div>
+      </div>
+      <div class="why-card reveal">
+        <div class="why-ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 2 3 7l9 5 9-5-9-5z"/><path d="M3 12l9 5 9-5M3 17l9 5 9-5"/></svg></div>
+        <div><h4>Hygienic Preparation</h4><p>Clean, careful kitchen and handling practices.</p></div>
+      </div>
+      <div class="why-card reveal">
+        <div class="why-ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 6v6l4 2"/><circle cx="12" cy="12" r="9"/></svg></div>
+        <div><h4>Timely Service</h4><p>We arrive, set up, and serve right on schedule.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ TESTIMONIALS ============ -->
+<section class="section" id="testimonials" style="background:var(--ivory-100);">
+  <div class="wrap">
+    <div class="section-head center reveal">
+      <div class="eyebrow" style="justify-content:center;">Kind Words</div>
+      <h2 class="section-title">What Our Clients Say</h2>
+      <p class="section-sub">[Placeholder testimonials — replace with real reviews from your guests and clients.]</p>
+    </div>
+    <div class="testi-track">
+      <div class="testi-card reveal" style="background:var(--white); border-color:rgba(28,26,20,0.08);">
+        <div class="testi-stars">★★★★★</div>
+        <p class="quote" style="color:var(--ink-900);">"The food was outstanding and the service was so smooth — our guests are still talking about the biryani. Surya Caterers made our wedding stress-free."</p>
+        <div class="testi-who">
+          <div class="testi-avatar">[N]</div>
+          <div><div class="n" style="color:var(--green-900);">[Client Name]</div><div class="r" style="color:var(--ink-700);">Wedding, Guwahati</div></div>
+        </div>
+      </div>
+      <div class="testi-card reveal" style="background:var(--white); border-color:rgba(28,26,20,0.08);">
+        <div class="testi-stars">★★★★★</div>
+        <p class="quote" style="color:var(--ink-900);">"Booked them for our office annual event — punctual, professional, and the spread was excellent. Highly recommend for corporate catering."</p>
+        <div class="testi-who">
+          <div class="testi-avatar">[N]</div>
+          <div><div class="n" style="color:var(--green-900);">[Client Name]</div><div class="r" style="color:var(--ink-700);">Corporate Event</div></div>
+        </div>
+      </div>
+      <div class="testi-card reveal" style="background:var(--white); border-color:rgba(28,26,20,0.08);">
+        <div class="testi-stars">★★★★★</div>
+        <p class="quote" style="color:var(--ink-900);">"From menu planning to the final dessert, everything was handled beautifully. They made our anniversary celebration truly special."</p>
+        <div class="testi-who">
+          <div class="testi-avatar">[N]</div>
+          <div><div class="n" style="color:var(--green-900);">[Client Name]</div><div class="r" style="color:var(--ink-700);">Anniversary Celebration</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ GALLERY ============ -->
+<section class="section" style="background:var(--green-900);">
+  <div class="wrap">
+    <div class="section-head center reveal">
+      <div class="eyebrow" style="justify-content:center; color:var(--gold-400);">
+        Moments We've Catered
+      </div>
+      <h2 class="section-title" style="color:var(--ivory-50);">Our Work in Pictures</h2>
+      <p class="section-sub" style="color:rgba(243,236,217,0.72);">[Add real photos from your events here to showcase your food, décor and set-ups.]</p>
+    </div>
+    <div class="gallery-grid">
+      <div class="gallery-item reveal"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3"><path d="M12 2c-1 3-3 4-3 7a3 3 0 0 0 6 0c0-3-2-4-3-7z"/><path d="M12 12v9M8 21h8"/></svg></div>
+      <div class="gallery-item reveal"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3"><ellipse cx="12" cy="12" rx="9" ry="5"/></svg></div>
+      <div class="gallery-item reveal"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3"><circle cx="12" cy="12" r="9"/><path d="M9 9h.01M15 9h.01M8 14c1.5 2 6.5 2 8 0"/></svg></div>
+      <div class="gallery-item reveal"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3"><path d="M8 2h8l-1 6H9L8 2z"/><path d="M9 8h6l1 13a1 1 0 0 1-1 1H9a1 1 0 0 1-1-1L9 8z"/></svg></div>
+      <div class="gallery-item reveal"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3"><rect x="3" y="7" width="18" height="13" rx="1"/></svg></div>
+      <div class="gallery-item reveal"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3"><path d="M4 19.5V6a2 2 0 0 1 2-2h13"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></div>
+      <div class="gallery-item reveal"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3"><path d="M20 12H4a8 8 0 0 0 16 0z"/><path d="M12 2v6"/></svg></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CTA BAND ============ -->
+<section class="section">
+  <div class="wrap">
+    <div class="cta-band reveal">
+      <h3>Planning an Event? Let's Talk Food.</h3>
+      <p>Tell us your date, guest count and occasion — we'll put together a custom catering plan and quote for you.</p>
+      <div class="hero-cta-row">
+        <a href="#contact" class="btn btn-gold">Get a Catering Quote</a>
+        <a href="https://wa.me/919864065485" target="_blank" rel="noopener" class="btn btn-outline">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.6 6.32A8.86 8.86 0 0 0 12.05 4 8.9 8.9 0 0 0 3.16 12.9c0 1.57.41 3.1 1.19 4.44L3 21l3.76-1.32a8.9 8.9 0 0 0 5.29 1.71h.01a8.9 8.9 0 0 0 8.89-8.9c0-2.38-.93-4.62-2.35-6.17zm-5.55 13.7h-.01a7.4 7.4 0 0 1-3.77-1.03l-.27-.16-2.8.98.94-2.72-.18-.28a7.4 7.4 0 0 1-1.14-3.98 7.42 7.42 0 0 1 7.43-7.43c1.98 0 3.85.77 5.25 2.18a7.35 7.35 0 0 1 2.17 5.25 7.42 7.42 0 0 1-7.62 7.19zm4.07-5.56c-.22-.11-1.31-.65-1.51-.72-.2-.08-.35-.11-.5.11-.15.22-.57.72-.7.87-.13.15-.26.16-.48.05-.22-.11-.94-.35-1.79-1.11-.66-.59-1.11-1.32-1.24-1.54-.13-.22-.01-.34.1-.45.1-.1.22-.26.33-.39.11-.13.15-.22.22-.37.08-.15.04-.28-.02-.39-.05-.11-.5-1.21-.69-1.66-.18-.43-.36-.37-.5-.38-.13-.01-.28-.01-.43-.01-.15 0-.39.06-.6.28-.2.22-.79.77-.79 1.87s.81 2.17.92 2.32c.11.15 1.6 2.44 3.87 3.42.54.23.96.37 1.29.48.54.17 1.03.15 1.42.09.43-.07 1.31-.53 1.5-1.05.18-.51.18-.95.13-1.05-.05-.09-.2-.15-.42-.26z"/></svg>
+          WhatsApp Us
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<section class="section" id="contact" style="background:var(--ivory-100);">
+  <div class="wrap">
+    <div class="section-head center reveal">
+      <div class="eyebrow" style="justify-content:center;">Get In Touch</div>
+      <h2 class="section-title">Request Your Catering Quote</h2>
+      <p class="section-sub">Share a few details about your event and we'll get back to you with a custom menu and quote — usually within 24 hours.</p>
+    </div>
+
+    <div class="contact-grid">
+      <div class="reveal">
+        <div class="contact-info-card">
+          <h4 style="color:var(--ivory-50); font-size:1.15rem; margin-bottom:6px;">Contact Details</h4>
+          <p style="color:rgba(243,236,217,0.7); font-size:.86rem;">Reach us directly — we're happy to talk through your event.</p>
+
+          <div class="contact-item">
+            <div class="ic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg></div>
+            <div>
+              <div class="lbl">Phone</div>
+              <div class="val"><a href="tel:+919864065485">+91 98640 65485</a> / <a href="tel:+918638442005">+91 86384 42005</a></div>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <div class="ic"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.6 6.32A8.86 8.86 0 0 0 12.05 4 8.9 8.9 0 0 0 3.16 12.9c0 1.57.41 3.1 1.19 4.44L3 21l3.76-1.32a8.9 8.9 0 0 0 5.29 1.71h.01a8.9 8.9 0 0 0 8.89-8.9c0-2.38-.93-4.62-2.35-6.17zm-5.55 13.7h-.01a7.4 7.4 0 0 1-3.77-1.03l-.27-.16-2.8.98.94-2.72-.18-.28a7.4 7.4 0 0 1-1.14-3.98 7.42 7.42 0 0 1 7.43-7.43c1.98 0 3.85.77 5.25 2.18a7.35 7.35 0 0 1 2.17 5.25 7.42 7.42 0 0 1-7.62 7.19z"/></svg></div>
+            <div>
+              <div class="lbl">WhatsApp</div>
+              <div class="val"><a href="https://wa.me/919864065485" target="_blank" rel="noopener">+91 98640 65485</a></div>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <div class="ic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg></div>
+            <div>
+              <div class="lbl">Email</div>
+              <div class="val"><a href="mailto:suryacaterer@yahoo.in">suryacaterer@yahoo.in</a></div>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <div class="ic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 21s-8-4.5-8-11a8 8 0 0 1 16 0c0 6.5-8 11-8 11z"/><circle cx="12" cy="10" r="2.5"/></svg></div>
+            <div>
+              <div class="lbl">Address / Service Area</div>
+              <div class="val">Lakhi Mandir Path, Sarbodai Nagar, Purbodai Path, Narbam, Lalmati, Guwahati&nbsp;-&nbsp;781029, Assam</div>
+            </div>
+          </div>
+
+          <div class="social-row">
+            <a href="[YOUR INSTAGRAM]" target="_blank" rel="noopener" class="social-btn" aria-label="Instagram">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></svg>
+            </a>
+            <a href="[YOUR FACEBOOK]" target="_blank" rel="noopener" class="social-btn" aria-label="Facebook">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+            </a>
+            <a href="mailto:suryacaterer@yahoo.in" class="social-btn" aria-label="Email">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="map-block">
+          <div class="pin">
+            <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 21s-8-4.5-8-11a8 8 0 0 1 16 0c0 6.5-8 11-8 11z"/><circle cx="12" cy="10" r="2.5"/></svg>
+            <span>Lalmati, Guwahati - 781029 [Map Embed Placeholder]</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="reveal">
+        <div class="form-card">
+          <h4 style="color:var(--green-900); font-size:1.1rem; margin-bottom:4px;">Tell Us About Your Event</h4>
+          <p style="color:var(--ink-700); font-size:.85rem; margin-bottom:20px;">Fields marked * are required.</p>
+          <form id="quoteForm">
+            <div class="form-row two">
+              <div class="field">
+                <label for="fname">Full Name *</label>
+                <input type="text" id="fname" name="fname" placeholder="Your name" required>
+              </div>
+              <div class="field">
+                <label for="fphone">Phone Number *</label>
+                <input type="tel" id="fphone" name="fphone" placeholder="+91 00000 00000" required>
+              </div>
+            </div>
+            <div class="form-row two">
+              <div class="field">
+                <label for="femail">Email Address</label>
+                <input type="email" id="femail" name="femail" placeholder="you@example.com">
+              </div>
+              <div class="field">
+                <label for="fevent">Event Type *</label>
+                <select id="fevent" name="fevent" required>
+                  <option value="" selected disabled>Select event type</option>
+                  <option>Wedding</option>
+                  <option>Birthday Party</option>
+                  <option>Corporate Event</option>
+                  <option>Private Event</option>
+                  <option>Anniversary</option>
+                  <option>Festival / Holiday</option>
+                  <option>School / College Event</option>
+                  <option>Other</option>
+                </select>
+              </div>
+            </div>
+            <div class="form-row two">
+              <div class="field">
+                <label for="fdate">Event Date</label>
+                <input type="date" id="fdate" name="fdate">
+              </div>
+              <div class="field">
+                <label for="fguests">Approx. Guest Count</label>
+                <input type="number" id="fguests" name="fguests" placeholder="e.g. 150" min="1">
+              </div>
+            </div>
+            <div class="field">
+              <label for="fmsg">Tell Us More</label>
+              <textarea id="fmsg" name="fmsg" placeholder="Venue, indoor/outdoor, cuisine preferences, budget range, or anything else we should know..."></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-block">Send Quote Request</button>
+            <p class="form-note">This form is a template — connect it to your email or booking system to start receiving enquiries. Prefer to talk? <a href="tel:+919864065485" style="color:var(--maroon-700); font-weight:600;">Call us</a> or <a href="https://wa.me/919864065485" target="_blank" rel="noopener" style="color:var(--maroon-700); font-weight:600;">message on WhatsApp</a>.</p>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="brand" style="align-items:center;">
+          <div class="brand-mark"><span>SC</span></div>
+          <div class="brand-text">
+            <span class="name" style="color:var(--ivory-50);">Surya Caterers</span>
+            <span class="tag">&amp; Decorators</span>
+          </div>
+        </div>
+        <p>Redefining Celebration — a complete solution for indoor and outdoor catering across Guwahati, Assam.</p>
+      </div>
+      <div class="footer-col">
+        <h5>Quick Links</h5>
+        <ul>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#menu">Menu</a></li>
+          <li><a href="#testimonials">Testimonials</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h5>Services</h5>
+        <ul>
+          <li><a href="#services">Wedding Catering</a></li>
+          <li><a href="#services">Corporate Catering</a></li>
+          <li><a href="#services">Private Events</a></li>
+          <li><a href="#services">Custom Catering</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h5>Contact</h5>
+        <ul>
+          <li><a href="tel:+919864065485">+91 98640 65485</a></li>
+          <li><a href="tel:+918638442005">+91 86384 42005</a></li>
+          <li><a href="mailto:suryacaterer@yahoo.in">suryacaterer@yahoo.in</a></li>
+          <li><a href="#contact">Lalmati, Guwahati - 781029</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Surya Caterers and Decorators. All rights reserved.</span>
+      <span>Designed with care for celebrations across Guwahati, Assam.</span>
+    </div>
+  </div>
+</footer>
+
+<!-- WhatsApp floating button -->
+<a href="https://wa.me/919864065485" target="_blank" rel="noopener" class="whatsapp-float" aria-label="Chat on WhatsApp">
+  <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor" style="position:relative; z-index:1;"><path d="M17.6 6.32A8.86 8.86 0 0 0 12.05 4 8.9 8.9 0 0 0 3.16 12.9c0 1.57.41 3.1 1.19 4.44L3 21l3.76-1.32a8.9 8.9 0 0 0 5.29 1.71h.01a8.9 8.9 0 0 0 8.89-8.9c0-2.38-.93-4.62-2.35-6.17zm-5.55 13.7h-.01a7.4 7.4 0 0 1-3.77-1.03l-.27-.16-2.8.98.94-2.72-.18-.28a7.4 7.4 0 0 1-1.14-3.98 7.42 7.42 0 0 1 7.43-7.43c1.98 0 3.85.77 5.25 2.18a7.35 7.35 0 0 1 2.17 5.25 7.42 7.42 0 0 1-7.62 7.19zm4.07-5.56c-.22-.11-1.31-.65-1.51-.72-.2-.08-.35-.11-.5.11-.15.22-.57.72-.7.87-.13.15-.26.16-.48.05-.22-.11-.94-.35-1.79-1.11-.66-.59-1.11-1.32-1.24-1.54-.13-.22-.01-.34.1-.45.1-.1.22-.26.33-.39.11-.13.15-.22.22-.37.08-.15.04-.28-.02-.39-.05-.11-.5-1.21-.69-1.66-.18-.43-.36-.37-.5-.38-.13-.01-.28-.01-.43-.01-.15 0-.39.06-.6.28-.2.22-.79.77-.79 1.87s.81 2.17.92 2.32c.11.15 1.6 2.44 3.87 3.42.54.23.96.37 1.29.48.54.17 1.03.15 1.42.09.43-.07 1.31-.53 1.5-1.05.18-.51.18-.95.13-1.05-.05-.09-.2-.15-.42-.26z"/></svg>
+</a>
+
+<script>
+// Sticky nav shadow
+const nav = document.getElementById('siteNav');
+window.addEventListener('scroll', () => {
+  nav.classList.toggle('scrolled', window.scrollY > 12);
+}, {passive:true});
+
+// Mobile menu
+const hamburgerBtn = document.getElementById('hamburgerBtn');
+const closeMenuBtn = document.getElementById('closeMenuBtn');
+const mobileMenu = document.getElementById('mobileMenu');
+const mobileOverlay = document.getElementById('mobileOverlay');
+
+function openMenu(){
+  mobileMenu.classList.add('open');
+  mobileOverlay.classList.add('open');
+  hamburgerBtn.classList.add('open');
+  hamburgerBtn.setAttribute('aria-expanded','true');
+  document.body.style.overflow='hidden';
+}
+function closeMenu(){
+  mobileMenu.classList.remove('open');
+  mobileOverlay.classList.remove('open');
+  hamburgerBtn.classList.remove('open');
+  hamburgerBtn.setAttribute('aria-expanded','false');
+  document.body.style.overflow='';
+}
+hamburgerBtn.addEventListener('click', () => {
+  mobileMenu.classList.contains('open') ? closeMenu() : openMenu();
+});
+closeMenuBtn.addEventListener('click', closeMenu);
+mobileOverlay.addEventListener('click', closeMenu);
+document.querySelectorAll('.mlink, .mobile-menu-cta a').forEach(a => a.addEventListener('click', closeMenu));
+
+// Scroll reveal
+const revealEls = document.querySelectorAll('.reveal');
+const io = new IntersectionObserver((entries) => {
+  entries.forEach(entry => {
+    if(entry.isIntersecting){
+      entry.target.classList.add('in');
+      io.unobserve(entry.target);
+    }
+  });
+}, {threshold:0.12});
+revealEls.forEach(el => io.observe(el));
+
+// Form (template — no backend)
+const quoteForm = document.getElementById('quoteForm');
+quoteForm.addEventListener('submit', function(e){
+  e.preventDefault();
+  alert("Thanks! This form is a template. Connect it to your email/CRM so enquiries reach you directly, or click Call / WhatsApp above to reach Surya Caterers right now.");
+});
+</script>
+</body>
+</html>
